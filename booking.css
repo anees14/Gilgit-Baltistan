@@ -1,0 +1,1198 @@
+/* ===== Fonts ===== */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Ubuntu', sans-serif;
+}
+
+/* ===== Body & Container ===== */
+html, body{
+  height: 100%;
+  width: 100%;
+  background: #e5e7eb;
+scroll-behavior: smooth;
+  
+}
+
+.container{
+  width: 100%;
+  min-height: 100vh;
+  padding-bottom: 50px;
+  position: relative;
+}
+
+/* ===== Dynamic Background Blobs =====
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+} */
+
+
+/* ===== Navbar ===== */
+.nav{
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  background-color: #e5e7eb;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10; 
+ 
+}
+
+.nav h1{
+  font-size: 32px;
+  font-weight: 700;
+  
+}
+
+.navhead{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+ }
+  .navhead a{
+    text-decoration: none;
+    color: #000;
+  }
+
+.menu{
+  display: none;
+ }
+.cancel{
+  display: none;
+}
+
+.navheadMenu{
+  display: none;
+}
+
+.navheadMenu a {
+  text-decoration: none;
+        color: #000;
+        font-size: 23px;
+        transition: all linear 0.3s;
+        position: relative;
+        font-weight: 100;
+}
+
+
+
+/* ===== Heading ===== */
+    .book {
+        font-size: 50px;
+        text-align: center;
+        margin-top: 40px;
+        color: #65c168;
+    }
+
+/* ===== Create Trip Button ===== */
+.tripCreate{
+  height: 80px;
+  width: 500px;
+  border-radius: 18px;
+  border: 1px solid #e5e7eb;
+  padding: 20px 10px;
+  margin: 30px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(15px);
+  transition: 0.4s ease;
+  cursor: pointer;
+}
+
+.tripCreate:hover{
+  transform: translateY(-5px) scale(1.02);
+ 
+}
+
+.tripCreate span{
+  font-size: 26px;
+}
+
+/* ===== Glass Text Card ===== */
+.text{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 55%;
+  margin: 40px auto;
+  padding: 40px 30px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(20px);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+  text-align: center;
+  animation: fadeUp 1s ease forwards;
+}
+
+/* Icons inside text */
+.icons{
+  display: flex;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.icons span{
+  font-size: 36px;
+  color: #65c168;
+  animation: floatIcon 3s infinite ease-in-out;
+}
+
+.icons span:nth-child(2){ animation-delay: 0.5s; }
+.icons span:nth-child(3){ animation-delay: 1s; }
+
+/* Text inside card */
+.text p{
+  font-size: 16px;
+  line-height: 28px;
+  color: #374151;
+}
+
+
+/* Booking Form Styles */
+.BookingForm {
+    position: fixed;
+    top: 0;
+    right: -100%; 
+    height: 100%;
+    width: 35%; /* 30-40% of screen */
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(20px);
+    box-shadow: -5px 0 30px rgba(0,0,0,0.1);
+    
+    transition: right 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+    z-index: 100;
+    overflow-y: auto;
+}
+
+.formNav{
+    height: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: #376e39; */
+    padding: 40px;
+}
+.formNav span{
+        transition: all cubic-bezier(0.19, 1, 0.22, 1) 1s;
+        cursor: pointer;
+
+}
+.formNav span:hover{
+    background-color: #61c664;
+    padding: 10px 10px;
+    border-radius: 50%;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1) 1s;
+    color: white;
+}
+
+/* Show the form */
+.BookingForm.active {
+    right: 0;
+}
+
+/* Form inside */
+.BookingForm form{
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
+}
+
+.BookingForm h2{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #2563eb;
+}
+
+.BookingForm label{
+    margin-top: 15px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.BookingForm input{
+    margin-top: 5px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    outline: none;
+    transition: 0.3s;
+}
+
+.BookingForm input:focus{
+    border-color: #65c168;
+    box-shadow: #489249;
+}
+
+.BookingForm #SubmitBtn{
+    margin-top: 25px;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #65c168;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.BookingForm  #SubmitBtn:hover{
+    background: #376e39;
+    transform: translateY(-2px);
+    color: white;
+}
+.travel-card {
+    width: 85%;
+    /* max-width: 1000px; */
+    border-radius: 18px;
+    height: 260px;
+    background: #fff;
+    /* backdrop-filter: blur(12px); */
+    display: flex;
+    margin: 10px auto;
+    border: 1px solid #908e8e57;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.booking-actions {
+    width: 200px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    position: absolute;
+    top: 21%;
+    left: 71%;
+    display: none;
+}
+
+.booking-actions h3 {
+  margin-bottom: 15px;
+  text-align: center;
+  color: #2e7d32;
+}
+
+.booking-actions ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.booking-actions button {
+    width: 100%;
+    padding: 10px 15px;
+    /* border-radius: 25px; */
+    border: none;
+    cursor: pointer;
+    background: #fff;
+    font-size: 14px;
+    transition: 0.3s 
+ease;
+}
+
+
+
+/* IMAGE */
+.card-image {
+    width: 38%;
+    position: relative;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.place-tag {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background: rgba(0,0,0,0.7);
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+}
+
+/* CONTENT */
+.card-content {
+    width: 62%;
+    padding: 20px 25px;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card-content h2 {
+    margin-bottom: 10px;
+    font-weight: bolder;
+    font-size: 32px;
+    font-family:Ubuntu ;
+    color: #2da331;
+}
+.card-content i {
+    position: absolute;
+top: 30px;
+    left: 90%;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px 30px;
+    font-size: 13px;
+}
+
+.details-grid span {
+    color: #65c168;
+}
+.details-grid p{
+  font-size: 15px;
+}
+/* COST */
+.cost-box {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background:#65c168;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+.cost-box span {
+    font-size: 17px;
+}
+.cost-box:hover{
+   background:#307b33;
+   transition: all cubic-bezier(0.19, 1, 0.22, 1) 1s;
+}
+/* Initial state: Hidden */
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1000; /* Sabse upar dikhe */
+    
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4); /* Dark overlay */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 8px;
+    /* text-align: center; */
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#modalOkBtn{
+  padding: 10px 20px;
+  border: none;
+  background-color: #65c168;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.closeBtn {
+    position: absolute;
+    top: 34%;
+    left: 60%;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #61c664;
+    color: white;
+    text-align: center;
+    line-height: 32px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.closeBtn:hover {
+    background-color: #4aa353; /* Hover me color change */
+    transform: scale(1.1);     /* Thoda zoom effect */
+}
+
+
+
+.footer {
+    background-color: #65c168;
+    color: #fff;
+    padding: 60px 20px 20px 40px;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+   
+   
+    gap: 40px;
+  }
+
+  .footer-column {
+    flex: 1 1 220px;
+    min-width: 220px;
+  }
+
+  .footer-column h4 {
+    margin-bottom: 20px;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-left: 4px solid #fff;
+    padding-left: 10px;
+  }
+
+  .footer-column p,
+  .footer-column a {
+    font-size: 14px;
+    color: rgba(255,255,255,0.9);
+    text-decoration: none;
+    line-height: 1.8;
+  }
+
+  .footer-column a:hover {
+    color: #2e4f2f;
+  }
+
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .footer-column ul li {
+    margin-bottom: 12px;
+  }
+
+  /* Instagram images */
+  .footer-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+.footer-gallery a {
+    /* width: 100%; */
+    border-radius: 50%;
+    background: #65c168;
+    transition: transform 0.3s;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+  .footer-gallery a:hover {
+    transform: scale(1.1);
+    border: 1px solid #2e4f2f;
+    background-color: #fff;
+  }
+
+  /* Bottom bar */
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 40px;
+    padding: 20px 0 0 0;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-size: 14px;
+  }
+/* Animations */
+@keyframes floatIcon{
+  0%{ transform: translateY(0px); }
+  50%{ transform: translateY(-10px); }
+  100%{ transform: translateY(0px); }
+}
+
+@keyframes fadeUp{
+  from{ opacity: 0; transform: translateY(40px); }
+  to{ opacity: 1; transform: translateY(0px); }
+}
+
+  @media (min-width: 2560px)  {
+.nav {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+     background-color: #e5e7eb;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav h1 {
+    font-size: 49px;
+    font-weight: 700;
+}
+.navhead a {
+    text-decoration: none;
+    color: #000;
+    font-size: 30px;
+    /* font-weight: 100; */
+}
+
+.book {
+    font-size: 150px;
+    text-align: center;
+    margin-top: 100px;
+    color: #65c168;
+}
+
+.tripCreate {
+    height: 100px;
+    width: 800px;
+    border-radius: 18px;
+    border: 1px solid #e5e7eb;
+    padding: 20px 10px;
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(15px);
+    transition: 0.4s 
+ease;
+    cursor: pointer;
+}
+.tripCreate span {
+    font-size: 46px;
+}
+.tripCreate h4{
+    font-size: 37px;
+}
+.travel-card {
+    width: 85%;
+    /* max-width: 1000px; */
+    border-radius: 18px;
+    height: 490px;
+    background: #fff;
+    /* backdrop-filter: blur(12px); */
+    display: flex;
+    margin: 10px auto;
+    border: 1px solid #908e8e57;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.BookingForm form {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 30px;
+    gap: 21px;
+}
+
+.card-content h2 {
+    margin-bottom: 10px;
+    font-weight: bolder;
+    font-size: 72px;
+    font-family: Ubuntu;
+    color: #2da331;
+}
+.details-grid p {
+    font-size: 32px;
+}
+
+.cost-box {
+    margin-top: 10px;
+    padding: 20px 18px;
+    background: #65c168;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 12px;
+    display: inline-block;
+  font-size: 27px;
+}
+.cost-box span {
+    font-size: 27px;
+}
+
+.text
+ {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 90%;
+    height: 450px;
+    margin: 40px auto;
+    padding: 40px 30px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(20px);
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    animation: fadeUp 1s 
+ease forwards;
+}
+
+
+.icons span {
+    font-size: 106px;
+    color: #65c168;
+    animation: floatIcon 3s infinite 
+ease-in-out;
+}
+.text p {
+    font-size: 36px;
+    line-height: 49px;
+    color: #374151;
+    letter-spacing: 1px;
+}
+
+.formNav {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: #376e39; */
+    padding: 40px;
+}
+.formNav h1{
+    font-size: 45px;
+}
+.formNav span {
+    font-size: 43px;
+    transition: all 
+cubic-bezier(0.19, 1, 0.22, 1) 1s;
+    cursor: pointer;
+}
+.BookingForm label {
+    margin-top: 15px;
+    font-weight: 500;
+    color: #374151;
+    margin-left: 12px;
+    font-size: 29px;
+}
+
+
+.BookingForm input
+
+ {
+    margin-top: 5px;
+    padding: 32px 22px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    outline: none;
+    font-size: 29px;
+    transition: 0.3s;
+}
+
+.card-content i {
+    position: absolute;
+    top: 36px;
+    left: 90%;
+    font-size: 46px;
+    cursor: pointer;
+}
+
+.booking-actions button {
+    width: 100%;
+    padding: 10px 15px;
+    /* border-radius: 25px; */
+    border: none;
+    cursor: pointer;
+    background: #fff;
+    font-size: 28px;
+    transition: 0.3s 
+ease;
+}
+
+.booking-actions {
+    width: 256px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    position: absolute;
+    top: 21%;
+    left: 71%;
+    display: none;
+}
+
+.footer-column p, .footer-column a {
+    font-size: 28px;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    line-height: 1.8;
+}
+.footer-column h4 {
+    margin-bottom: 30px;
+    font-size: 38px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-left: 4px solid #fff;
+    padding-left: 10px;
+}
+.footer-gallery a
+ {
+    /* width: 100%; */
+    border-radius: 50%;
+    background: #65c168;
+    transition: transform 0.3s;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 46px;
+}
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 40px;
+    padding: 20px 0 0 0;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-size: 34px;
+}
+}
+@media (max-width: 1024px) {
+      .booking-actions {
+    width: 200px;
+    padding: 20px;
+     background-color: #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    position: absolute;
+    top: 52px;
+    left: 58%;
+    display: none;
+}
+.booking-actions ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+}
+     
+@media (max-width: 768px) {
+    .nav {
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+     background-color: #e5e7eb;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav h1
+
+ {
+    font-size: 25px;
+    font-weight: 700;
+}
+.navhead {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.navhead a {
+    font-size: 15px;
+    text-decoration: none;
+    color: #000;
+}
+
+.book
+
+ {
+    font-size: 45px;
+    text-align: center;
+    margin-top: 40px;
+    color: #65c168;
+}
+.tripCreate
+ {
+    height: 80px;
+    width: 350px;
+    border-radius: 18px;
+    border: 1px solid #e5e7eb;
+    padding: 20px 10px;
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(15px);
+    transition: 0.4s 
+ease;
+    cursor: pointer;
+}
+.card-content h2 {
+    margin-bottom: 10px;
+    font-weight: bolder;
+    font-size: 25px;
+    font-family: Ubuntu;
+    color: #2da331;
+}
+.details-grid p {
+    font-size: 13px;
+}
+.travel-card {
+    width: 99%;
+    /* max-width: 1000px; */
+    border-radius: 18px;
+    height: 260px;
+    background: #fff;
+    /* backdrop-filter: blur(12px); */
+    display: flex;
+    margin: 10px auto;
+    border: 1px solid #908e8e57;
+    overflow: hidden;
+    transition: 0.4s;
+}
+.CardContainer{
+    padding: 20px;
+}
+
+.booking-actions {
+    width: 160px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    position: absolute;
+    top: 31px;
+    left: 53%;
+    display: none;
+}
+
+.footer {
+    background-color: #65c168;
+    color: #fff;
+    padding: 24px 20px 20px 40px;
+}
+
+.formNav {
+    height: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: #376e39; */
+    padding: 26px;
+}
+.formNav h1{
+    font-size: 19px;
+}
+.formNav span {
+    font-size: 21px;
+    transition: all 
+cubic-bezier(0.19, 1, 0.22, 1) 1s;
+    cursor: pointer;
+}
+.BookingForm label
+ {
+    margin-top: 15px;
+    font-weight: 500;
+    color: #374151;
+    font-size: 12px;
+}
+.BookingForm input {
+    margin-top: 5px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    outline: none;
+    transition: 0.3s;
+    font-size: 12px;
+}
+
+  }
+@media (max-width:600px){
+    .nav h1{
+      font-size: 18px;
+    }
+    .navhead {
+   display: none;
+   }
+
+.menu{
+  display: block;
+  cursor: pointer;
+  font-size: 19px;
+ }
+
+ /* DEFAULT (hidden but ready to transition) */
+.navheadMenu {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 70px);
+  padding: 30px 25px;
+
+  display: flex;               /* don't use display:none */
+  flex-direction: column;
+  gap: 22px;
+
+  opacity: 0;                  /* invisible */
+  transform: translateY(-10px);/* small lift for nicer animation */
+  pointer-events: none;        /* allow clicks through */
+  background-color: rgba(101,193,104,0.98);
+  transition: opacity .45s cubic-bezier(.175,.885,.32,1.275),
+              transform .45s cubic-bezier(.175,.885,.32,1.275);
+  z-index: 99;
+}
+
+/* VISIBLE state */
+.navheadMenu.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;        /* now links are clickable */
+}
+
+
+.cancel{
+  display: none;
+  font-size: 19px;
+}
+
+
+
+/* Menu Items */
+.navheadMenu a {
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: none;
+    letter-spacing: 0.6px;
+    color: #ffffff;
+    cursor: pointer;
+    padding: 8px 5px;
+    border-radius: 10px;
+    transition: 0.35s ease;
+}
+
+/* Hover effect */
+.navheadMenu h3:hover {
+    background: rgba(255, 255, 255, 0.08);
+    padding-left: 15px;
+    color: #65c168;
+}
+
+.tripCreate {
+    height: 81px;
+    width: 250px;
+    border-radius: 18px;
+    border: 1px solid #e5e7eb;
+    padding: 11px 6px;
+    margin: 26px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(15px);
+    transition: 0.4s 
+ease;
+    cursor: pointer;
+}
+
+    .book {
+        font-size: 40px;
+        text-align: center;
+        margin-top: 40px;
+        color: #65c168;
+    }
+.icons span {
+    font-size: 25px;
+    color: #65c168;
+    animation: floatIcon 3s infinite 
+ease-in-out;
+}
+
+.text p {
+    font-size: 14px;
+    line-height: 28px;
+    color: #374151;
+}
+.text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 91%;
+    margin: 40px auto;
+    padding: 40px 30px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(20px);
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    animation: fadeUp 1s 
+ease forwards;
+}
+
+.BookingForm{
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100%;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(20px);
+    box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
+    transition: right 0.6s 
+cubic-bezier(0.19, 1, 0.22, 1);
+    z-index: 100;
+    overflow-y: auto;
+}
+
+.travel-card{
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: nowrap;
+}
+
+.card-image {
+    width: 100%;
+    position: relative;
+}
+    .card-content {
+        width: 100%;
+        padding: 20px 10px;
+        color: black;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+.card-content i {
+    position: absolute;
+top: 30px;
+    left: 90%;
+    font-size: 16px;
+    cursor: pointer;
+}
+    .card-content h2 {
+    margin-bottom: 10px;
+    font-weight: bolder;
+    font-size: 23px;
+    font-family: Ubuntu;
+    color: #2da331;
+}
+
+.details-grid p {
+    font-size: 11px;
+}
+
+.cost-box {
+    margin-top: 10px;
+    padding: 8px 9px;
+    background: #65c168;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 12px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+.cost-box span
+ {
+    font-size: 12px;
+}
+
+.place-tag {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: white;
+    font-size: 9px;
+}
+
+
+.booking-actions {
+        width: 139px;
+        padding: 6px;
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        font-family: Arial, sans-serif;
+        position: absolute;
+        top: 17%;
+        font-size: 4px;
+        left: 41%;
+        display: none;
+    }
+.CardContainer{
+  
+    padding: 15px;
+}
+.footer {
+    background-color: #65c168;
+    color: #fff;
+    padding: 60px 20px 20px 40px;
+    height: fit-content;
+    width: 100%;
+}
+}

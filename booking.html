@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Your Trip</title>
+
+    <!-- Google Font & Icons -->
+     <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="booking.css" />
+</head>
+
+<body>
+
+    <!-- Dynamic background blobs -->
+    
+
+    <div class="container">
+
+        <!-- NAVBAR -->
+        <div class="nav">
+            <h1>Gilgit Baltistan</h1>
+<i class="ri-menu-3-line menu"></i>
+<i class="ri-close-fill cancel"></i>
+
+         <div class="navhead">
+                    <a href="#home"><h3>Home</h3></a>
+                    <a href="#gallery">  <h3>Gallery</h3></a>
+                    <a href="#destination"> <h3>Destination</h3></a>
+                    <a href="#contact"><h3>Contact us</h3></a>
+                    <a href="#about"><h3>About us</h3></a>
+                  
+                   
+                    
+                </div>
+        </div>
+
+        
+             <div class="navheadMenu">
+                     <a href="#home"><h3>Home</h3></a>
+                    <a href="#gallery">  <h3>Gallery</h3></a>
+                    <a href="#destination"> <h3>Destination</h3></a>
+                    <a href="#contact"><h3>Contact us</h3></a>
+                    <a href="#about"><h3>About us</h3></a>
+                </div>
+
+        <!-- BOOK HEADING -->
+        <h1 class="book">Book Your Trip</h1>
+
+        <!-- CREATE TRIP BUTTON -->
+        <div class="tripCreate">
+            <span class="material-symbols-outlined">add</span>
+            <h4>Create a New Trip</h4>
+        </div>
+
+        <!-- GLASS TEXT CARD -->
+        <div class="text">
+
+            <div class="icons">
+                <span class="material-symbols-outlined">travel</span>
+                <span class="material-symbols-outlined">beach_access</span>
+                <span class="material-symbols-outlined">terrain</span>
+            </div>
+
+            <p>
+                Turn your dreams into a journey Discover the untouched beauty of Gilgit-Baltistan
+                Explore hidden valleys and crystal-clear lakes
+                Witness majestic mountains and peaceful landscapes
+                Connect with nature like never before
+                Create moments that stay with you forever
+                Your unforgettable adventure starts here
+            </p>
+
+        </div>
+
+
+        <div class="BookingForm">
+            <div class="formNav">
+                <h1>Gilgit Baltistan</h1>
+                <span class="material-symbols-outlined">close</span>
+            </div>
+            <form action="">
+                <label for="FirstName">FirstName</label>
+                <input type="text" placeholder="Enter your First Name" id="FirstName">
+                <label for="LastName">LastName</label>
+                <input type="text" placeholder="Enter your Last Name" id="LastName">
+                <label for="MyEmail">Email</label>
+                <input type="email" id="MyEmail" >
+                <label for="Phone">Phone Number</label>
+                <input type="number" id="Phone">
+                <label for="MyDestination">Destination</label>
+                <input type="text" placeholder="Where to ?" id="MyDestination">
+                <label for="NumPeople">Number of People</label>
+                <input type="number" id="NumPeople">
+                <label for="Days">Number of Days</label>
+                <input type="Number" id="Days">
+                <label for="Rooms">Number of Rooms</label>
+                <input type="number" id="Rooms">
+                <label for="Date">Departure Date </label>
+                <input type="date" id="Date" >
+                <input type="submit" id="SubmitBtn">
+            </form>
+        </div>
+
+    <div class="CardContainer">
+        
+    </div>
+
+   <div id="customAlertModal" class="modal">
+    <div class="modal-content">
+        
+        <p>Fill all fields first!</p>
+        <button id="modalOkBtn">OK</button>
+    </div>
+</div>
+
+</div>
+        <!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- About -->
+    <div class="footer-column">
+      <h4>About</h4>
+     
+      <p>Explore the breathtaking landscapes of Gilgit-Baltistan with us. From majestic mountains to serene lakes, we offer the best travel packages for every adventure seeker.</p>
+      <p>Email: <a href="mailto:info@domain.com">info@domain.com</a></p>
+      <p>Phone: +92 0312 000 000</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Destination</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Latest News -->
+    <div class="footer-column">
+      <h4>Latest Trips</h4>
+      <ul>
+        <li><a href="#">K2 Base Camp Trek – 2025</a></li>
+        <li><a href="#">Fairy Meadows Adventure</a></li>
+        <li><a href="#">Hunza Valley Sightseeing</a></li>
+      </ul>
+    </div>
+
+    <!-- Instagram -->
+    <div class="footer-column">
+      <h4>Social Link</h4>
+      <div class="footer-gallery">
+                <a href="#"><i class="ri-facebook-box-fill"></i></a>
+                <a href="#"><i class="ri-instagram-line"></i></a>
+                <a href="#"><i class="ri-twitter-x-line"></i></a>
+                <a href="#"><i class="ri-linkedin-box-fill"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>&copy; 2025 All Rights Reserved</p>
+  
+  </div>
+</footer>
+
+    </div>
+<script src="booking.js"></script>
+</body>
+
+</html>
